@@ -6,7 +6,7 @@ Notion の「ロボプロ（コード保存用）」ページに書きためた�
 
 | フォルダ・ファイル | 中身 |
 |---|---|
-| `kachaka/connection.md` | カチャカの接続方法（コマンド） |
+| `kachaka/README.md` | カチャカの接続方法（手順書） |
 | `kachaka/nav_no_speech.py` | kachaka.nav 発話なし |
 | `kachaka/nav_with_speech.py` | kachaka.nav 発話あり |
 | `image_recognition/timestamp.py` | タイムスタンプ表示 |
